@@ -25,9 +25,9 @@ script.js    # Mobile nav, scroll reveals, active section highlighting
    - Contact links live in `<section id="contact">`.
 2. **Colors / fonts** — edit the custom properties at the top of `styles.css`
    (`--accent`, `--accent-2`, `--gradient`, `--bg`, …).
-3. **Portrait** — replace `assets/portrait.jpg` with your own photo
-   (4:5 aspect, used in the About section and the nav logo) and
-   `assets/favicon.png` for the browser tab icon.
+3. **Portrait & logo** — replace `assets/portrait.jpg` (4:5, About section),
+   `assets/logo.jpg` (square, nav logo), and `assets/favicon.png` (browser tab icon)
+   with your own photos.
 4. **Project art** — swap the gradient `div.card-art` for
    `<img src="assets/project-1.jpg" alt="..." />` (keep the card border radius).
 

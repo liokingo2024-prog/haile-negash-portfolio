@@ -128,7 +128,6 @@ ul {
   height: 38px;
   border-radius: 11px;
   object-fit: cover;
-  object-position: 50% 25%;
   border: 1px solid var(--border-strong);
 }
 
