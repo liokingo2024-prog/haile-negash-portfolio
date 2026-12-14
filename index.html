@@ -14,7 +14,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -24,8 +24,8 @@
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Haile Negash — home">
-        <img class="brand-mark" src="assets/logo.jpg" alt="" width="38" height="38" />
-        <span class="brand-text">Haile&nbsp;Negash</span>
+        <img class="brand-mark" src="assets/logo.jpg" alt="" width="36" height="36" />
+        <span class="brand-text">Haile Negash</span>
       </a>
 
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
@@ -44,81 +44,71 @@
   <main id="main">
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <div class="hero-bg" aria-hidden="true">
-        <div class="blob blob-a"></div>
-        <div class="blob blob-b"></div>
-        <div class="grid-overlay"></div>
-      </div>
-
-      <div class="container hero-inner">
-        <p class="eyebrow reveal">Web · Flutter · Game Developer</p>
-        <h1 class="reveal">I ship across<br /><span class="accent">web, mobile &amp; games.</span></h1>
-        <p class="lede reveal">
-          I'm <strong>Haile Negash</strong> — a developer building web apps,
-          Flutter mobile apps, and Godot games.
-          <!-- PLACEHOLDER: adjust tagline -->
-        </p>
-
-        <div class="hero-actions reveal">
-          <a class="btn btn-primary" href="#work">View my work</a>
-          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Web · Flutter · Game Developer</p>
+          <h1 class="reveal">Haile Negash</h1>
+          <p class="lede reveal">
+            I build web apps, Flutter mobile apps, and Godot games — from first
+            prototype to deployed release. <!-- PLACEHOLDER: adjust summary -->
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#work">View work</a>
+            <a class="btn btn-secondary" href="#contact">Contact me</a>
+          </div>
         </div>
 
-        <ul class="hero-stats reveal" aria-label="Quick facts">
-          <li><strong>Web</strong><span>apps &amp; sites</span></li>
-          <li><strong>Flutter</strong><span>cross-platform apps</span></li>
-          <li><strong>Godot</strong><span>games &amp; tools</span></li>
-        </ul>
+        <div class="hero-photo reveal">
+          <img src="assets/portrait.jpg" alt="Portrait of Haile Negash" width="820" height="1024" />
+        </div>
       </div>
-
-      <a class="scroll-cue" href="#about" aria-label="Scroll to about">
-        <span></span>
-      </a>
     </section>
 
     <!-- ============ ABOUT ============ -->
     <section id="about" class="section">
-      <div class="container about-grid">
-        <div class="portrait reveal">
-          <div class="portrait-frame">
-            <img src="assets/portrait.jpg" alt="Portrait of Haile Negash" width="820" height="1024" />
+      <div class="container">
+        <p class="section-label reveal">About</p>
+        <div class="about-grid">
+          <h2 class="reveal">Developer across web, mobile, and games.</h2>
+          <div class="about-copy">
+            <p class="reveal">
+              I'm a developer working end to end: responsive web applications with
+              modern JavaScript, cross-platform Flutter apps for Android and iOS, and
+              games built in the Godot Engine. <!-- PLACEHOLDER: expand your story -->
+            </p>
+            <p class="reveal">
+              I take projects from first sketch to shipped release — design,
+              development, and deployment — with a focus on clean code and interfaces
+              that stay out of the way. <!-- PLACEHOLDER -->
+            </p>
+
+            <dl class="facts reveal">
+              <div>
+                <dt>Location</dt>
+                <dd>Addis Ababa, Ethiopia</dd> <!-- PLACEHOLDER -->
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>Web, Flutter, game development</dd> <!-- PLACEHOLDER -->
+              </div>
+              <div>
+                <dt>Availability</dt>
+                <dd>Open to freelance &amp; collaborations</dd> <!-- PLACEHOLDER -->
+              </div>
+            </dl>
           </div>
-        </div>
-
-        <div class="about-copy">
-          <p class="section-label reveal">01 — About</p>
-          <h2 class="reveal">One developer, three platforms.</h2>
-          <p class="reveal">
-            I build products end to end: responsive <strong>web apps</strong> with modern
-            JavaScript, cross-platform <strong>Flutter</strong> apps for Android and iOS,
-            and games in the <strong>Godot Engine</strong>. I care about clean code,
-            fast iteration, and interfaces that feel effortless. <!-- PLACEHOLDER: expand your story -->
-          </p>
-          <p class="reveal">
-            I take ideas from first sketch to shipped release — design,
-            development, and deployment. Outside of work I prototype tools,
-            break things on purpose, and learn loudly. <!-- PLACEHOLDER -->
-          </p>
-
-          <ul class="about-facts reveal">
-            <li><span>Based in</span>Addis Ababa, Ethiopia</li> <!-- PLACEHOLDER -->
-            <li><span>Focus</span>Web, Flutter, game development</li> <!-- PLACEHOLDER -->
-            <li><span>Open to</span>Freelance &amp; collaborations</li>
-          </ul>
         </div>
       </div>
     </section>
 
     <!-- ============ WORK ============ -->
-    <section id="work" class="section">
+    <section id="work" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <div>
-            <p class="section-label reveal">02 — Selected Work</p>
-            <h2 class="reveal">Projects I've shipped &amp; am building.</h2>
-          </div>
-          <p class="section-note reveal">Placeholder projects — swap in your real ones in <code>index.html</code>.</p>
+          <p class="section-label reveal">Work</p>
+          <p class="section-note reveal">Placeholder projects — replace with your own in <code>index.html</code>.</p>
         </div>
+        <h2 class="reveal">Selected projects</h2>
 
         <div class="work-grid">
           <!-- PLACEHOLDER PROJECT 1 — Web -->
@@ -128,7 +118,7 @@
             </div>
             <div class="card-body">
               <h3>Project One</h3>
-              <p>Short one-liner about the web app, the problem it solves, and your role.</p>
+              <p>Short description of the web app, the problem it solves, and your role.</p>
               <ul class="tags"><li>Frontend</li><li>API</li><li>UI/UX</li></ul>
               <div class="card-links">
                 <a href="#" aria-label="Open Project One">Live&nbsp;→</a>
@@ -144,7 +134,7 @@
             </div>
             <div class="card-body">
               <h3>Project Two</h3>
-              <p>Short one-liner about the mobile app, its core feature, and your role.</p>
+              <p>Short description of the mobile app, its core feature, and your role.</p>
               <ul class="tags"><li>Flutter</li><li>Dart</li><li>Firebase</li></ul>
               <div class="card-links">
                 <a href="#" aria-label="View Project Two">Details&nbsp;→</a>
@@ -160,7 +150,7 @@
             </div>
             <div class="card-body">
               <h3>Project Three</h3>
-              <p>Short one-liner about the game, its hook, and your role on it.</p>
+              <p>Short description of the game, its hook, and your role on it.</p>
               <ul class="tags"><li>Gameplay</li><li>GDScript</li><li>3D</li></ul>
               <div class="card-links">
                 <a href="#" aria-label="Play Project Three">Play&nbsp;→</a>
@@ -176,7 +166,7 @@
             </div>
             <div class="card-body">
               <h3>Project Four</h3>
-              <p>Short one-liner about the API, service, or tool and what it powers.</p>
+              <p>Short description of the API, service, or tool and what it powers.</p>
               <ul class="tags"><li>Node.js</li><li>REST</li><li>Database</li></ul>
               <div class="card-links">
                 <a href="#" aria-label="Details for Project Four">Details&nbsp;→</a>
@@ -190,53 +180,54 @@
 
     <!-- ============ SKILLS ============ -->
     <section id="skills" class="section">
-      <div class="container skills-grid">
-        <div>
-          <p class="section-label reveal">03 — Toolkit</p>
-          <h2 class="reveal">What I work with.</h2>
-          <p class="reveal muted">
-            A practical stack I reach for on every project, plus tools I keep in rotation.
-            <!-- PLACEHOLDER -->
-          </p>
-        </div>
+      <div class="container">
+        <p class="section-label reveal">Skills</p>
+        <div class="skills-grid">
+          <div>
+            <h2 class="reveal">Tools I work with</h2>
+            <p class="muted reveal">The stack I reach for on most projects. <!-- PLACEHOLDER --></p>
+          </div>
 
-        <div class="skill-groups">
-          <div class="skill-group reveal">
-            <h3>Web</h3>
-            <ul class="chips"><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>HTML / CSS</li><li>Tailwind</li></ul> <!-- PLACEHOLDER -->
-          </div>
-          <div class="skill-group reveal">
-            <h3>Mobile</h3>
-            <ul class="chips"><li>Flutter</li><li>Dart</li><li>Firebase</li><li>REST APIs</li></ul> <!-- PLACEHOLDER -->
-          </div>
-          <div class="skill-group reveal">
-            <h3>Games</h3>
-            <ul class="chips"><li>Godot 4</li><li>GDScript</li><li>C#</li><li>Blender</li></ul>
-          </div>
-          <div class="skill-group reveal">
-            <h3>Backend &amp; Tools</h3>
-            <ul class="chips"><li>Node.js</li><li>Databases</li><li>Git</li><li>Deployment</li></ul> <!-- PLACEHOLDER -->
-          </div>
+          <dl class="skill-list">
+            <div class="reveal">
+              <dt>Web</dt>
+              <dd>JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind</dd> <!-- PLACEHOLDER -->
+            </div>
+            <div class="reveal">
+              <dt>Mobile</dt>
+              <dd>Flutter, Dart, Firebase, REST APIs</dd> <!-- PLACEHOLDER -->
+            </div>
+            <div class="reveal">
+              <dt>Games</dt>
+              <dd>Godot 4, GDScript, C#, Blender</dd>
+            </div>
+            <div class="reveal">
+              <dt>Backend &amp; tools</dt>
+              <dd>Node.js, databases, Git, deployment</dd> <!-- PLACEHOLDER -->
+            </div>
+          </dl>
         </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section section-contact">
+    <section id="contact" class="section section-alt">
       <div class="container">
-        <div class="contact-card reveal">
-          <p class="section-label">04 — Contact</p>
-          <h2>Let's build something great.</h2>
-          <p class="muted">Open to freelance work, collaborations, and good conversations.</p>
-
-          <a class="email-link" href="mailto:hello@example.com">hello@example.com</a>
-          <!-- PLACEHOLDER: put your real email above -->
-
-          <ul class="socials">
-            <li><a href="https://github.com/liokingo2024-prog" target="_blank" rel="noopener">GitHub</a></li>
-            <li><a href="https://linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a></li> <!-- PLACEHOLDER -->
-            <li><a href="https://your-studio.itch.io" target="_blank" rel="noopener">itch.io</a></li> <!-- PLACEHOLDER -->
-          </ul>
+        <p class="section-label reveal">Contact</p>
+        <div class="contact-grid reveal">
+          <div>
+            <h2>Get in touch</h2>
+            <p class="muted">Open to freelance work and collaborations.</p>
+          </div>
+          <div class="contact-details">
+            <a class="email-link" href="mailto:hello@example.com">hello@example.com</a>
+            <!-- PLACEHOLDER: put your real email above -->
+            <ul class="socials">
+              <li><a href="https://github.com/liokingo2024-prog" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a></li> <!-- PLACEHOLDER -->
+              <li><a href="https://your-studio.itch.io" target="_blank" rel="noopener">itch.io</a></li> <!-- PLACEHOLDER -->
+            </ul>
+          </div>
         </div>
       </div>
     </section>
