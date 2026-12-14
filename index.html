@@ -20,6 +20,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <header class="site-header" id="top">
     <div class="container header-inner">
@@ -44,16 +45,22 @@
   <main id="main">
     <!-- ============ HERO ============ -->
     <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+        <span class="hero-spotlight"></span>
+      </div>
+
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow reveal">Web · Flutter · Game Developer</p>
+          <p class="eyebrow reveal"><span class="pulse-dot" aria-hidden="true"></span>Web · Flutter · Game Developer</p>
           <h1 class="reveal">Haile Negash</h1>
-          <p class="lede reveal">
-            I build web apps, Flutter mobile apps, and Godot games — from first
-            prototype to deployed release. <!-- PLACEHOLDER: adjust summary -->
+          <p class="lede reveal" aria-label="I build web apps, Flutter mobile apps, and Godot games — from first prototype to deployed release.">
+            <span aria-hidden="true">I build <span class="rotator"><span class="rotator-word" id="rotator-word">web apps</span></span> — from first prototype to deployed release.</span>
           </p>
           <div class="hero-actions reveal">
-            <a class="btn btn-primary" href="#work">View work</a>
+            <a class="btn btn-primary" href="#work">View work <span class="btn-arrow" aria-hidden="true">→</span></a>
             <a class="btn btn-secondary" href="#contact">Contact me</a>
           </div>
 
@@ -68,8 +75,11 @@
         </div>
 
         <div class="hero-photo reveal">
-          <div class="photo-frame">
+          <div class="photo-frame" id="photo-frame">
             <img src="assets/portrait.jpg" alt="Portrait of Haile Negash" width="820" height="1024" />
+            <span class="float-chip chip-1">React</span>
+            <span class="float-chip chip-2">Flutter</span>
+            <span class="float-chip chip-3">Godot 4</span>
           </div>
           <p class="photo-badge"><span class="status-dot" aria-hidden="true"></span>Open to work</p>
         </div>
