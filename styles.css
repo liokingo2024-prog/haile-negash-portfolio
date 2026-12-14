@@ -49,6 +49,7 @@ body {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -193,11 +194,26 @@ ul {
 
 /* ---------- Hero ---------- */
 .hero {
-  padding: calc(var(--header-h) + 84px) 0 96px;
+  position: relative;
+  padding: calc(var(--header-h) + 88px) 0 100px;
   border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, #f5f8ff 0%, #ffffff 72%);
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -180px;
+  right: -140px;
+  width: 560px;
+  height: 560px;
+  background: radial-gradient(circle, rgba(29, 78, 216, 0.09), transparent 65%);
+  pointer-events: none;
 }
 
 .hero-grid {
+  position: relative;
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: 72px;
@@ -264,15 +280,89 @@ h1 {
   transform: translateY(-1px);
 }
 
-.hero-photo img {
+.hero-stack {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.hero-stack-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.hero-stack ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hero-stack li {
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--chip-bg);
+  color: #344054;
+}
+
+.hero-photo {
+  position: relative;
+  justify-self: end;
+  width: min(100%, 350px);
+}
+
+.photo-frame {
+  position: relative;
+}
+
+.photo-frame::before {
+  content: "";
+  position: absolute;
+  inset: 22px -22px -22px 22px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #e3ebff, #eef2ff);
+}
+
+.photo-frame img {
+  position: relative;
   width: 100%;
-  max-width: 340px;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  margin-left: auto;
-  border-radius: 16px;
+  border-radius: 20px;
   border: 1px solid var(--border);
-  box-shadow: 0 16px 40px -20px rgba(16, 24, 40, 0.25);
+  box-shadow: 0 20px 44px -22px rgba(16, 24, 40, 0.3);
+}
+
+.photo-badge {
+  position: absolute;
+  left: -18px;
+  bottom: 24px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  box-shadow: 0 10px 24px -12px rgba(16, 24, 40, 0.28);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #12b76a;
+  box-shadow: 0 0 0 3px rgba(18, 183, 106, 0.2);
 }
 
 /* ---------- Sections ---------- */
@@ -606,11 +696,14 @@ h3 {
   }
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 44px;
+    gap: 48px;
   }
-  .hero-photo img {
-    margin-inline: 0;
-    max-width: 280px;
+  .hero-photo {
+    justify-self: start;
+    width: min(100%, 300px);
+  }
+  .photo-badge {
+    left: -12px;
   }
   .about-grid,
   .skills-grid,
