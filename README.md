@@ -1,6 +1,6 @@
 # Haile Negash — Portfolio
 
-A fast, dependency-free personal portfolio for **Haile Negash** (Mogle Studio) —
+A fast, dependency-free personal portfolio for **Haile Negash** —
 web, Flutter, and game developer. Built with plain HTML, CSS, and JavaScript —
 no build step required.
 
@@ -25,9 +25,9 @@ script.js    # Mobile nav, scroll reveals, active section highlighting
    - Contact links live in `<section id="contact">`.
 2. **Colors / fonts** — edit the custom properties at the top of `styles.css`
    (`--accent`, `--accent-2`, `--gradient`, `--bg`, …).
-3. **Portrait** — add an image at `assets/portrait.jpg`, then in
-   `index.html` replace the `<span>HN</span>` inside `.portrait-frame`
-   with `<img src="assets/portrait.jpg" alt="Haile Negash" />`.
+3. **Portrait** — replace `assets/portrait.jpg` with your own photo
+   (4:5 aspect, used in the About section and the nav logo) and
+   `assets/favicon.png` for the browser tab icon.
 4. **Project art** — swap the gradient `div.card-art` for
    `<img src="assets/project-1.jpg" alt="..." />` (keep the card border radius).
 
