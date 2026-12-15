@@ -19,12 +19,11 @@ script.js    # Mobile nav, scroll reveals, active section highlighting
 
 ## Customizing
 
-1. **Text & projects** — open `index.html` and replace everything marked
-   `PLACEHOLDER`.
-   - Projects live in `<section id="work">` — duplicate a `<article class="card">`.
+1. **Text & projects** — open `index.html` and edit the copy directly.
+   - Projects live in `<section id="work">` — duplicate an `<article class="card">`.
    - Contact links live in `<section id="contact">`.
 2. **Colors / fonts** — edit the custom properties at the top of `styles.css`
-   (`--accent`, `--accent-2`, `--gradient`, `--bg`, …).
+   (`--accent`, `--bg`, `--text`, `--radius`, …).
 3. **Portrait & logo** — replace `assets/portrait.jpg` (4:5, About section),
    `assets/logo.jpg` (square, nav logo), and `assets/favicon.png` (browser tab icon)
    with your own photos.
