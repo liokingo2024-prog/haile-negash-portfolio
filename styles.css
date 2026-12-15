@@ -712,6 +712,45 @@ h3 {
   text-decoration: underline;
 }
 
+.card-cta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 34px;
+  border-style: dashed;
+  border-color: var(--border-strong);
+  background: linear-gradient(160deg, #ffffff, #f2f6ff);
+}
+
+.card-cta:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: var(--accent);
+}
+
+.card-cta h3 {
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.card-cta p {
+  font-size: 14.5px;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+  max-width: 40ch;
+}
+
+.card-cta .cta-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.card-cta:hover .cta-link {
+  text-decoration: underline;
+}
+
 /* ---------- Skills ---------- */
 .skills-grid {
   display: grid;
@@ -834,6 +873,8 @@ h3 {
 .work-grid .reveal:nth-child(2) { transition-delay: 0.06s; }
 .work-grid .reveal:nth-child(3) { transition-delay: 0.12s; }
 .work-grid .reveal:nth-child(4) { transition-delay: 0.18s; }
+.work-grid .reveal:nth-child(5) { transition-delay: 0.24s; }
+.work-grid .reveal:nth-child(6) { transition-delay: 0.3s; }
 .skill-list .reveal:nth-child(2) { transition-delay: 0.06s; }
 .skill-list .reveal:nth-child(3) { transition-delay: 0.12s; }
 .skill-list .reveal:nth-child(4) { transition-delay: 0.18s; }

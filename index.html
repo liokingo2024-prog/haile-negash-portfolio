@@ -17,6 +17,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Haile Negash",
+    "jobTitle": "Web, Flutter & Game Developer",
+    "email": "mailto:liokingo2024@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Addis Ababa", "addressCountry": "ET" },
+    "sameAs": ["https://github.com/liokingo2024-prog"],
+    "knowsAbout": ["Web Development", "Flutter", "Godot Engine", "Three.js", "React", "TypeScript"]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -67,7 +80,7 @@
           <div class="hero-stack reveal">
             <span class="hero-stack-label">Core stack</span>
             <ul>
-              <li>React / Next.js</li>
+              <li>React · Three.js</li>
               <li>Flutter</li>
               <li>Godot 4</li>
             </ul>
@@ -94,28 +107,28 @@
           <h2 class="reveal">Developer across web, mobile, and games.</h2>
           <div class="about-copy">
             <p class="reveal">
-              I'm a developer working end to end: responsive web applications with
-              modern JavaScript, cross-platform Flutter apps for Android and iOS, and
-              games built in the Godot Engine. <!-- PLACEHOLDER: expand your story -->
+              I'm a self-taught developer building across three platforms: interactive
+              3D web tools with React and Three.js, cross-platform apps with Flutter,
+              and games with the Godot Engine.
             </p>
             <p class="reveal">
-              I take projects from first sketch to shipped release — design,
-              development, and deployment — with a focus on clean code and interfaces
-              that stay out of the way. <!-- PLACEHOLDER -->
+              My work is project-based and end-to-end — design, development, and
+              deployment — with a focus on clean code and interfaces that stay out of
+              the way.
             </p>
 
             <dl class="facts reveal">
               <div>
                 <dt>Location</dt>
-                <dd>Addis Ababa, Ethiopia</dd> <!-- PLACEHOLDER -->
+                <dd>Addis Ababa, Ethiopia</dd>
               </div>
               <div>
                 <dt>Focus</dt>
-                <dd>Web, Flutter, game development</dd> <!-- PLACEHOLDER -->
+                <dd>Web, Flutter, game development</dd>
               </div>
               <div>
                 <dt>Availability</dt>
-                <dd>Open to freelance &amp; collaborations</dd> <!-- PLACEHOLDER -->
+                <dd>Open to freelance &amp; collaborations</dd>
               </div>
             </dl>
           </div>
@@ -126,75 +139,85 @@
     <!-- ============ WORK ============ -->
     <section id="work" class="section section-alt">
       <div class="container">
-        <div class="section-head">
-          <p class="section-label reveal">Work</p>
-          <p class="section-note reveal">Placeholder projects — replace with your own in <code>index.html</code>.</p>
-        </div>
+        <p class="section-label reveal">Work</p>
         <h2 class="reveal">Selected projects</h2>
 
         <div class="work-grid">
-          <!-- PLACEHOLDER PROJECT 1 — Web -->
-          <article class="card reveal">
-            <div class="card-art art-1" aria-hidden="true">
-              <span class="art-tag">Web · React / Next.js</span>
-            </div>
-            <div class="card-body">
-              <h3>Project One</h3>
-              <p>Short description of the web app, the problem it solves, and your role.</p>
-              <ul class="tags"><li>Frontend</li><li>API</li><li>UI/UX</li></ul>
-              <div class="card-links">
-                <a href="#" aria-label="Open Project One">Live&nbsp;→</a>
-                <a href="#" aria-label="Source code for Project One">Code&nbsp;→</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- PLACEHOLDER PROJECT 2 — Flutter -->
           <article class="card reveal">
             <div class="card-art art-2" aria-hidden="true">
-              <span class="art-tag">Flutter · Android &amp; iOS</span>
+              <span class="art-tag">Flutter · 3D Tool</span>
             </div>
             <div class="card-body">
-              <h3>Project Two</h3>
-              <p>Short description of the mobile app, its core feature, and your role.</p>
-              <ul class="tags"><li>Flutter</li><li>Dart</li><li>Firebase</li></ul>
+              <h3>RIG-CAR</h3>
+              <p>Browser workbench that auto-rigs 3D vehicles for Godot 4: drop in a GLB/glTF model, review detected wheels, preview the wireframe in 3D, and export a ready-to-drive VehicleBody3D rig.</p>
+              <ul class="tags"><li>Flutter Web</li><li>Dart</li><li>3D</li><li>Godot 4</li></ul>
               <div class="card-links">
-                <a href="#" aria-label="View Project Two">Details&nbsp;→</a>
-                <a href="#" aria-label="Source code for Project Two">Code&nbsp;→</a>
+                <a href="https://rig-car-web.vercel.app" target="_blank" rel="noopener" aria-label="Open RIG-CAR live app">Live&nbsp;→</a>
+                <a href="https://github.com/liokingo2024-prog/rig-car" target="_blank" rel="noopener" aria-label="RIG-CAR source code on GitHub">Code&nbsp;→</a>
               </div>
             </div>
           </article>
 
-          <!-- PLACEHOLDER PROJECT 3 — Game -->
           <article class="card reveal">
             <div class="card-art art-3" aria-hidden="true">
+              <span class="art-tag">React · Three.js</span>
+            </div>
+            <div class="card-body">
+              <h3>ArsenalFX Studio</h3>
+              <p>Three.js weapon VFX studio with volumetric muzzle flashes, particle ballistics, procedural gunshot and foley audio synthesis, and game-ready asset downloads.</p>
+              <ul class="tags"><li>React</li><li>Three.js</li><li>TypeScript</li><li>Web Audio</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/liokingo2024-prog/ArsenalFX-Studio" target="_blank" rel="noopener" aria-label="ArsenalFX Studio source code on GitHub">Code&nbsp;→</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-art art-4" aria-hidden="true">
+              <span class="art-tag">React · Three.js</span>
+            </div>
+            <div class="card-body">
+              <h3>ForgeArm 3D</h3>
+              <p>Interactive 3D parametric weapon gunsmith with a PBR material studio, rig tester, AI co-pilot, and game-ready GLB export.</p>
+              <ul class="tags"><li>React</li><li>Three.js</li><li>TypeScript</li><li>Firebase</li></ul>
+              <div class="card-links">
+                <a href="https://github.com/liokingo2024-prog/ForgeArm3D" target="_blank" rel="noopener" aria-label="ForgeArm 3D source code on GitHub">Code&nbsp;→</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-art art-1" aria-hidden="true">
               <span class="art-tag">Godot 4 · Game</span>
             </div>
             <div class="card-body">
-              <h3>Project Three</h3>
-              <p>Short description of the game, its hook, and your role on it.</p>
-              <ul class="tags"><li>Gameplay</li><li>GDScript</li><li>3D</li></ul>
+              <h3>Arbegnaw</h3>
+              <p>Tactical first-person shooter in development with Godot 4 — first-person gameplay, 3D characters, and level work in an ongoing solo project.</p>
+              <ul class="tags"><li>Godot 4</li><li>GDScript</li><li>FPS</li><li>3D</li></ul>
               <div class="card-links">
-                <a href="#" aria-label="Play Project Three">Play&nbsp;→</a>
-                <a href="#" aria-label="Source code for Project Three">Code&nbsp;→</a>
+                <a href="https://github.com/liokingo2024-prog/arbegnaw" target="_blank" rel="noopener" aria-label="Arbegnaw source code on GitHub">Code&nbsp;→</a>
               </div>
             </div>
           </article>
 
-          <!-- PLACEHOLDER PROJECT 4 — Backend / Tool -->
           <article class="card reveal">
-            <div class="card-art art-4" aria-hidden="true">
-              <span class="art-tag">Backend · API</span>
+            <div class="card-art art-2" aria-hidden="true">
+              <span class="art-tag">Flutter · Education App</span>
             </div>
             <div class="card-body">
-              <h3>Project Four</h3>
-              <p>Short description of the API, service, or tool and what it powers.</p>
-              <ul class="tags"><li>Node.js</li><li>REST</li><li>Database</li></ul>
+              <h3>Ethio Amharic</h3>
+              <p>Flutter app that teaches Amharic through a 100-level path across five tracks — alphabet, tracing, words, sentences, and speaking — with XP, hearts, and progress.</p>
+              <ul class="tags"><li>Flutter</li><li>Dart</li><li>Material 3</li><li>Speech</li></ul>
               <div class="card-links">
-                <a href="#" aria-label="Details for Project Four">Details&nbsp;→</a>
-                <a href="#" aria-label="Source code for Project Four">Code&nbsp;→</a>
+                <a href="https://github.com/liokingo2024-prog/ethio-duolingo-flutter" target="_blank" rel="noopener" aria-label="Ethio Amharic source code on GitHub">Code&nbsp;→</a>
               </div>
             </div>
+          </article>
+
+          <article class="card card-cta reveal">
+            <h3>More on GitHub</h3>
+            <p>More projects, experiments, and source code on my GitHub profile.</p>
+            <a class="cta-link" href="https://github.com/liokingo2024-prog" target="_blank" rel="noopener">github.com/liokingo2024-prog&nbsp;→</a>
           </article>
         </div>
       </div>
@@ -207,25 +230,25 @@
         <div class="skills-grid">
           <div>
             <h2 class="reveal">Tools I work with</h2>
-            <p class="muted reveal">The stack I reach for on most projects. <!-- PLACEHOLDER --></p>
+            <p class="muted reveal">The stack I reach for on most projects.</p>
           </div>
 
           <dl class="skill-list">
             <div class="reveal">
               <dt>Web</dt>
-              <dd>JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind</dd> <!-- PLACEHOLDER -->
+              <dd>JavaScript, TypeScript, React, Three.js, Vite, Tailwind CSS, HTML &amp; CSS</dd>
             </div>
             <div class="reveal">
               <dt>Mobile</dt>
-              <dd>Flutter, Dart, Firebase, REST APIs</dd> <!-- PLACEHOLDER -->
+              <dd>Flutter, Dart, Material 3, Firebase</dd>
             </div>
             <div class="reveal">
               <dt>Games</dt>
-              <dd>Godot 4, GDScript, C#, Blender</dd>
+              <dd>Godot 4, GDScript, 3D rigging, Blender</dd>
             </div>
             <div class="reveal">
               <dt>Backend &amp; tools</dt>
-              <dd>Node.js, databases, Git, deployment</dd> <!-- PLACEHOLDER -->
+              <dd>Node.js, Express, REST APIs, Gemini API, Git, Vercel</dd>
             </div>
           </dl>
         </div>
@@ -240,14 +263,12 @@
           <div>
             <h2>Get in touch</h2>
             <p class="muted">Open to freelance work and collaborations.</p>
-            <p class="muted">Reach me directly at the email or socials.</p>
+            <p class="muted">Reach me directly by email.</p>
           </div>
           <div class="contact-details">
             <a class="email-link" href="mailto:liokingo2024@gmail.com">liokingo2024@gmail.com</a>
             <ul class="socials">
               <li><a href="https://github.com/liokingo2024-prog" target="_blank" rel="noopener">GitHub</a></li>
-              <li><a href="https://linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a></li> <!-- PLACEHOLDER -->
-              <li><a href="https://your-studio.itch.io" target="_blank" rel="noopener">itch.io</a></li> <!-- PLACEHOLDER -->
             </ul>
           </div>
         </div>
