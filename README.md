@@ -27,8 +27,8 @@ script.js    # Mobile nav, scroll reveals, active section highlighting
 3. **Portrait & logo** — replace `assets/portrait.jpg` (4:5, About section),
    `assets/logo.jpg` (square, nav logo), and `assets/favicon.png` (browser tab icon)
    with your own photos.
-4. **Project art** — swap the gradient `div.card-art` for
-   `<img src="assets/project-1.jpg" alt="..." />` (keep the card border radius).
+4. **Project screenshots** — replace `assets/work-*.jpg` (1200×600, 2:1)
+   to update the project card images.
 
 ## Local preview
 
